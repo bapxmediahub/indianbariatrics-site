@@ -1,0 +1,38 @@
+/.idea
+/.vscode
+
+# Local archives and extracted bundles
+*.zip
+*.tar
+*.tar.gz
+
+# Environment and secrets
+/.env
+/@core/.env
+/@core/.env.*
+!/@core/.env.example
+
+# PHP dependencies and generated autoload files
+/@core/vendor/
+/@core/composer.phar
+
+# Node dependencies and build cache
+/@core/node_modules/
+/@core/npm-debug.log
+/@core/yarn-error.log
+
+# Laravel runtime files
+/@core/storage/*.key
+/@core/storage/logs/*.log
+/@core/storage/framework/cache/data/
+/@core/storage/framework/sessions/
+/@core/storage/framework/views/
+/@core/bootstrap/cache/*.php
+
+# Public runtime uploads
+/assets/uploads/
+/@core/public/storage/
+
+# OS files
+.DS_Store
+Thumbs.db
