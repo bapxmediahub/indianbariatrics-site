@@ -29,8 +29,7 @@
 /@core/storage/framework/views/
 /@core/bootstrap/cache/*.php
 
-# Public runtime uploads
-/assets/uploads/
+# Public site media from the live installation
 /@core/public/storage/
 
 # OS files
