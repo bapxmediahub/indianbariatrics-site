@@ -2,7 +2,6 @@
 /.vscode
 
 # Local archives and extracted bundles
-*.zip
 *.tar
 *.tar.gz
 
@@ -12,8 +11,7 @@
 /@core/.env.*
 !/@core/.env.example
 
-# PHP dependencies and generated autoload files
-/@core/vendor/
+# Bundled PHP dependencies are tracked for this inherited live-site package.
 /@core/composer.phar
 
 # Node dependencies and build cache
