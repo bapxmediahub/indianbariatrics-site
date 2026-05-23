@@ -127,15 +127,6 @@
 
                                                 <div class="billing-details-wrapper">
                                                     <div class="order-tab-wrap">
-                                                        <nav>
-                                                            <div class="nav nav-tabs" role="tablist">
-                                                                @if(!auth()->guard('web')->check())
-                                                                    <a class="nav-item nav-link disabled" disabled id="nav-home-tab" data-toggle="tab" href="#nav-home" role="tab"  aria-selected="true"><i class="fas fa-user"></i></a>
-                                                                @endif
-                                                                {{-- <a class="nav-item nav-link  @if(auth()->check()) active @else disabled @endif" disabled id="nav-profile-tab" data-toggle="tab" href="#nav-profile" role="tab" aria-controls="nav-profile" aria-selected="false"><i class="fas fa-address-book"></i></a> --}}
-                                                                <a class="nav-item nav-link  active"  id="nav-profile-tab" data-toggle="tab" href="#nav-profile" role="tab" aria-controls="nav-profile" aria-selected="false"><i class="fas fa-address-book"></i></a>
-                                                            </div>
-                                                        </nav>
                                                         <div class="tab-content" >
                                                             @if(!auth()->guard('web')->check())
                                                                 {{-- <div class="tab-pane fade show active" id="nav-home" role="tabpanel"> --}}
